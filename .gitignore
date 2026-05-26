@@ -1,0 +1,17 @@
+# Build artifacts
+stackchan_ha_addons/stackchan-server/server/stackchan-server
+stackchan_ha_addons/stackchan-server/server/tmp/
+
+# Data directory (credentials & conversation history — never commit)
+/data/
+
+# Go
+*.test
+vendor/
+
+# Editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
